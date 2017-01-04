@@ -63,7 +63,7 @@ There are many other ways to retrieve data with `MFQuery`. You can retrieve many
 
 #### Basic Query ####
 
-In many cases, there is a condition that need to specify which datas you want to retrieve. The `MFQuery` offers different ways to retrieve a list of `beacon`s. The general pattern is to create a `MFQuery`, put conditions on it, and then retrieve a `NSArray` of matching `MFBeacon`s using the `findAsync` method with a `MFArrayResultBlock`. For example, to retrieve `MFBeacon`s data with a `name`, use the `whereEqualTo` method to constrain the `value` for a `key`:
+In many cases, there is a condition that need to specify which datas you want to retrieve. The `MFQuery` offers different ways to retrieve a list of `beacon`s. The general pattern is to create a `MFQuery`, put conditions on it, and then retrieve a `NSArray` of matching `MFBeacon`s using the `findAsync` method with a `MFArrayResultBlock`. For example, to retrieve `MFBeacon`s data with a `name`, use the `whereKey:equalTo:` method to constrain the `value` for a `key`:
 
 ```objective-c
 MFQuery *query = [MFBeacon query];
