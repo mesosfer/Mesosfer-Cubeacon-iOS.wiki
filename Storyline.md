@@ -8,7 +8,7 @@ Here is some predefined **Storyline** object :
 
 ### Saving Storylines ###
 
-Let’s say you want to save the `Storyline` described above to the Mesosfer Cloud with `saveAsync` method:
+Let’s say you want to save the `MFStoryline` described above to the Mesosfer Cloud with `saveAsyncWithBlock:` method:
 
 ```objective-c
 // create new storyline object with title
@@ -29,7 +29,7 @@ storyline.isEnabled = YES;
 
 ### Retrieve Storylines ###
 
-If you need to fetch a **Storyline** with the latest data that is in the cloud, you can call the `fetchAsync` method like so:
+If you need to fetch a **Storyline** with the latest data that is in the cloud, you can call the `fetchAsyncWithBlock:` method like so:
 
 ```objective-c
 // create storyline from existing objecId
@@ -52,7 +52,7 @@ There are many other ways to retrieve data with `MFQuery`. You can retrieve many
 
 #### Basic Query ####
 
-In many cases, there is a condition that need to specify which datas you want to retrieve. The `MFQuery` offers different ways to retrieve a list of `Storyline`s. The general pattern is to create a `MFQuery`, put conditions on it, and then retrieve a `List` of matching `MFStoryline`s using the `findAsync` method with a block. For example, to retrieve `Storyline`s data where `isEnabled`, use the `whereEqualTo` method to constrain the `value` for a `key`:
+In many cases, there is a condition that need to specify which datas you want to retrieve. The `MFQuery` offers different ways to retrieve an array of `MFStoryline`s. The general pattern is to create a `MFQuery`, put conditions on it, and then retrieve a `NSArray` of matching `MFStoryline`s using the `findAsyncWithBlock:` method. For example, to retrieve `MFStoryline`s data where `isEnabled`, use the `whereEqualTo` method to constrain the `value` for a `key`:
 
 ```objective-c
 MFQuery *query = [MFStoryline query];
@@ -71,7 +71,7 @@ MFQuery *query = [MFStoryline query];
 Refer to this [link](https://docs.mesosfer.com/ios.html#querying-data) to learn more about query constraint.
 
 ### Update Storyline ###
-After getting the `Storyline` data, you can update your data that stored in cloud using method `saveAsync`.
+After getting the `MFStoryline` data, you can update your data that stored in cloud using method `saveAsyncWithBlock:`.
 
 ```objective-c
 MFStoryline *storyline; // fetched storyline data
@@ -92,7 +92,7 @@ storyline.isEnabled = NO;
 
 ### Delete Storyline ###
 
-To delete a `Storyline` from the Mesosfer Cloud, use method `deleteAsync` :
+To delete a `MFStoryline` from the Mesosfer Cloud, use method `deleteAsyncWithBlock:` :
 
 ```objective-c
 // the current Storyline object to delete
