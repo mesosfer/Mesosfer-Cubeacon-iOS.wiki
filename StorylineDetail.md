@@ -16,7 +16,7 @@ Here is some predefined **StorylineDetail** object :
 
 ### Saving Storyline Details ###
 
-Let’s say you want to save the `StorylineDetail` described above to the Mesosfer Cloud with `saveAsyncWithBlock:` method:
+Let’s say you want to save the `MFStorylineDetail` described above to the Mesosfer Cloud with `saveAsyncWithBlock:` method:
 
 ```objective-c
 // Storyline object
@@ -81,7 +81,7 @@ There are many other ways to retrieve data with `MFQuery`. You can retrieve many
 
 #### Basic Query ####
 
-In many cases, there is a condition that need to specify which datas you want to retrieve. The `MFQuery` offers different ways to retrieve a list of `Storyline`s. The general pattern is to create a `MFQuery`, put conditions on it, and then retrieve a `List` of matching `MFStorylineDetail`s using the `findAsync` method with block. For example, to retrieve `Storyline`s data with **campaign** `VIDEO` and **event** `ENTER`, use the `whereEqualTo` method to constrain the `value` for a `key`:
+In many cases, there is a condition that need to specify which datas you want to retrieve. The `MFQuery` offers different ways to retrieve an array of `MFStoryline`s. The general pattern is to create a `MFQuery`, put conditions on it, and then retrieve a `NSArray` of matching `MFStorylineDetail`s using the `findAsyncWithBlock:` method. For example, to retrieve `MFStoryline`s data with **campaign** `VIDEO` and **event** `ENTER`, use the `whereEqualTo` method to constrain the `value` for a `key`:
 
 ```objective-c
 MFQuery *query = [MFStorylineDetail query];
