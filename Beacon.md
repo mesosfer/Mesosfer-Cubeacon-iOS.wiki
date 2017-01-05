@@ -11,7 +11,7 @@ Here is some predefined **Beacon** object :
 
 ### Saving Beacons ###
 
-Let’s say you want to save the `Beacon` described above to the Mesosfer Cloud. The interface is similar to a `Dictionary`, plus the `saveAsyncWithBlock:` method:
+Let’s say you want to save the `MFBeacon` described above to the Mesosfer Cloud. The interface is similar to a `NSDictionary`, plus the `saveAsyncWithBlock:` method:
 
 ```objective-c
 // create object beacon with name
@@ -63,7 +63,7 @@ There are many other ways to retrieve data with `MFQuery`. You can retrieve many
 
 #### Basic Query ####
 
-In many cases, there is a condition that need to specify which datas you want to retrieve. The `MFQuery` offers different ways to retrieve a list of `beacon`s. The general pattern is to create a `MFQuery`, put conditions on it, and then retrieve a `NSArray` of matching `MFBeacon`s using the `findAsync` method with a `MFArrayResultBlock`. For example, to retrieve `MFBeacon`s data with a `name`, use the `whereKey:equalTo:` method to constrain the `value` for a `key`:
+In many cases, there is a condition that need to specify which datas you want to retrieve. The `MFQuery` offers different ways to retrieve an array of `MFBeacon`s. The general pattern is to create a `MFQuery`, put conditions on it, and then retrieve a `NSArray` of matching `MFBeacon`s using the `findAsyncWithBlock:` method. For example, to retrieve `MFBeacon`s data with a `name`, use the `whereKey:equalTo:` method to constrain the `value` for a `key`:
 
 ```objective-c
 MFQuery *query = [MFBeacon query];
@@ -82,7 +82,7 @@ MFQuery *query = [MFBeacon query];
 Refer to this [link](https://docs.mesosfer.com/ios.html#querying-data) to learn more about query constraint.
 
 ### Update Beacon ###
-After getting the `beacon` data, you can update your data that stored in cloud using method `saveAsyncWithBlock:`.
+After getting the `MFBeacon` data, you can update your data that stored in cloud using method `saveAsyncWithBlock:`.
 
 ```objective-c
 MFBeacon *beacon; // fetched beacon data
@@ -105,7 +105,7 @@ beacon[@"timestamp"] = [NSDate date];
 
 ### Delete Beacon ###
 
-To delete a `beacon` from the Mesosfer Cloud, use method `deleteAsyncWithBlock:` :
+To delete a `MFBeacon` from the Mesosfer Cloud, use method `deleteAsyncWithBlock:` :
 
 ```objective-c
 // the current beacon object to delete
