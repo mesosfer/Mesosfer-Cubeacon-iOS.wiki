@@ -14,7 +14,7 @@ Here is some predefined **Log** object :
 
 ### Sending Logs ###
 
-Let’s say you want to send a `Log` to Mesosfer Cloud with `sendAsyncWithBlock:` method:
+Let’s say you want to send a `MFLog` to Mesosfer Cloud with `sendAsyncWithBlock:` method:
 
 ```objective-c
 // create log object with beacon object, event and module
